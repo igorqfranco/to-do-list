@@ -38,7 +38,20 @@
         </div>
         <form id="register-form" class="form-stack">
           <label class="field-label" for="username">Nome de usuário</label>
-          <input class="text-input" type="text" id="username" name="username" autocomplete="username" placeholder="Escolha seu nome de usuário" minlength="2" required>
+          <input
+  class="text-input"
+  type="text"
+  id="username"
+  name="username"
+  autocomplete="username"
+  placeholder="Escolha seu nome de usuário"
+  minlength="2"
+  pattern="\S+"
+  title="O nome de usuário não pode conter espaços."
+  oninput="this.value = this.value.replace(/\s/g, '')"
+  required
+>
+<small class="field-hint">Não utilize espaços no nome de usuário.</small>
 
           <label class="field-label" for="email">E-mail</label>
           <input class="text-input" type="email" id="email" name="email" autocomplete="email" placeholder="voce@exemplo.com" required>
