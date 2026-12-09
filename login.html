@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acesse a central digital do sócio-torcedor do Macacos FC.">
+  <title>Área da diretoria | Macacos FC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-intro" aria-labelledby="intro-title">
+      <a class="brand brand-light" href="login.html" aria-label="Macacos FC, página inicial">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MACACOS<span class="brand-dot"> FC</span></span>
+      </a>
+      <div class="intro-copy">
+        <span class="eyebrow eyebrow-light">CLUBE • COMUNIDADE • PAIXÃO</span>
+        <h1 id="intro-title">Mais que um clube.<br>Uma <em>paixão.</em></h1>
+        <p>Vista nossas cores, faça parte do time e acesse sua central exclusiva do diretor.</p>
+        <div class="club-pillars"><span>ORGULHO</span><i></i><span>TRADIÇÃO</span><i></i><span>TORCIDA</span></div>
+      </div>
+      <div class="intro-bottom"><span class="intro-line"></span><span>A NOSSA FORÇA VEM DA TORCIDA.</span></div>
+    </section>
+
+    <section class="auth-panel" aria-labelledby="login-title">
+      <div class="auth-form-wrap">
+        <div class="auth-heading">
+          <span class="eyebrow">PORTAL OFICIAL DO DIRETOR</span>
+          <h2 id="login-title">Entre para o jogo.</h2>
+          <p>Acesse sua área do diretor.</p>
+        </div>
+        <form id="login-form" class="form-stack">
+          <label class="field-label" for="username">Nome de usuário</label>
+          <input class="text-input" type="text" id="username" name="username" autocomplete="username" placeholder="Seu nome de usuário" required>
+
+          <div class="label-row">
+            <label class="field-label" for="password">Senha</label>
+          </div>
+          <input class="text-input" type="password" id="password" name="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+
+          <p class="form-feedback" id="login-feedback" role="alert" aria-live="polite"></p>
+          <button class="button button-primary button-full" type="submit">
+            <span>Entrar</span><span aria-hidden="true">→</span>
+          </button>
+        </form>
+        <p class="auth-switch">Ainda não tem uma conta? <a href="cadastro.html">Criar conta</a></p>
+        <p class="auth-footnote">MACACOS FC • NOSSA CASA, NOSSA TORCIDA.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
